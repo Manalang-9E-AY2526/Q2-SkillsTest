@@ -1,0 +1,29 @@
+body{
+    background-image: url(obbg\ \(1\).jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+form{
+    font-family: "Cal Sans", sans-serif;
+}
+
+.container {
+    background-color: rgba(88, 108, 131, 0.15);
+    margin: 40px auto;          
+    padding: 30px;
+    border-radius: 5px;        
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+footer{
+    font-family: "Google Sans", sans-serif;
+}
+
+h1{
+    font-family: "Cal Sans", sans-serif;
+    text-align: center;
+    margin: 40px auto;
+    color: #0D6EFD;
+}
